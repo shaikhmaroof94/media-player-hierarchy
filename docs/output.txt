@@ -1,0 +1,22 @@
+Input (if any): No keyboard input is required. All values (the five-item library and the six
+invalid cases) are written directly in Main.java.
+
+Output :
+=== Road Trip Mix (5/5 items) ===
+1. [AUDIO]   Midnight Drive by The Neon Owls  (5:56)
+2. [VIDEO]   Java in 100 Seconds @ 1080p  (1:45, incl. 5s ad)
+3. [PODCAST] Ep.12 Design Patterns Explained with Ravi Kumar  (42:00 at 1.5x)
+4. [AUDIO]   Morning Coffee by Lena Park  (4:03)
+5. [VIDEO]   City Timelapse @ 4K  (10:00)
+Total running time: 1:03:44
+
+=== Empty List (0/3 items) ===
+Playlist is empty, nothing to play.
+
+=== Error handling ===
+Add to full playlist -> rejected: Playlist "Road Trip Mix" is full (capacity 5)
+Add null item -> rejected: Cannot add a null item
+Negative length -> rejected: Length must be positive, got -10
+Blank title -> rejected: Title must not be empty
+Speed out of range -> rejected: Playback speed must be between 0.5x and 2.0x, got 3.0x
+Zero capacity -> rejected: Capacity must be positive, got 0
