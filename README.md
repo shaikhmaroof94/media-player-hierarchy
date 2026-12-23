@@ -47,29 +47,53 @@ Design a base `Media` type with `play()` and `duration()` methods that are overr
 
 ## Project Structure
 
-```
+
+```text
 media-player-hierarchy/
-├── src/mediaplayer/
-│   ├── Media.java
-│   ├── Audio.java
-│   ├── Video.java
-│   ├── Podcast.java
-│   ├── Playlist.java
-│   ├── TimeFormatter.java
-│   └── Main.java
-├── docs/            (project report PDF)
+├── src/
+│   └── mediaplayer/
+│       ├── Media.java
+│       ├── Audio.java
+│       ├── Video.java
+│       ├── Podcast.java
+│       ├── Playlist.java
+│       ├── TimeFormatter.java
+│       └── Main.java
+├── docs/
+│   ├── report/
+│   │   └── Project_Report.pdf
+│   └── output/
+│       ├── output.pdf
+│       └── output.txt
+├── out/
 ├── .gitignore
 └── README.md
 ```
 
-## Compile and Run
+## Documentation
+
+- [Project Report](docs/report/Project_Report.pdf)
+- [Program Output (PDF)](docs/output/output.pdf)
+- [Program Output (Text)](docs/output/output.txt)
+
+## Execution
 
 Requires JDK 11 or newer.
 
+Compile the source files:
+
 ```bash
 javac -d out src/mediaplayer/*.java
+```
+
+Run the application:
+
+```bash
 java -cp out mediaplayer.Main
 ```
+
+
+
 
 ## Sample Output
 
